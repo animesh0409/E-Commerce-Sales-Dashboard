@@ -76,4 +76,3 @@ The project uses multiple datasets including:
 * Include **customer lifetime value (CLV)** analysis
 
 ---
-Just tell me 👍
